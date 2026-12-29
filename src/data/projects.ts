@@ -17,6 +17,16 @@ export interface Project {
 // Order within a month is preserved; the page sorts newest month first.
 export const projects: Project[] = [
   {
+    id: 'graph-folk',
+    title: 'Graph Folk',
+    description: 'Professional relationship tracker. Your network as a graph clustered by firm, a follow-up queue to work through, and AI agents that log interactions for you over MCP.',
+    date: '2026-12',
+    tag: 'venture',
+    image: '/graph-folk-logo.png',
+    tech: ['Next.js', 'Supabase', 'MCP'],
+    link: { url: 'https://graphfolk.com', label: 'Visit', external: true },
+  },
+  {
     id: 'pokemon-stock-checker',
     title: 'Pokemon Card Stock Checker',
     description: 'Watches retail stores and free Discord servers for Pokemon cards in stock at MSRP.',
