@@ -22,7 +22,7 @@ export const projects: Project[] = [
     description: 'Professional relationship tracker. Your network as a graph clustered by firm, a follow-up queue to work through, and AI agents that log interactions for you over MCP.',
     date: '2026-12',
     tag: 'venture',
-    image: '/graph-folk-logo.png',
+    image: '/graph-folk-card.png',
     tech: ['Next.js', 'Supabase', 'MCP'],
     link: { url: 'https://graphfolk.com', label: 'Visit', external: true },
   },
